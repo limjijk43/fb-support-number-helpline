@@ -1,0 +1,8 @@
+Uri: https://fb-support-number.vercel.app/?gad_source=1
+File Name: C:\Users\Locked Door\Desktop\fb-support-number.vercel.app\index.htm.html
+Content Type: text/html
+
+Uri: https://plausible.io/js/script.js
+File Name: C:\Users\Locked Door\Desktop\fb-support-number.vercel.app\js\script.js
+Content Type: application/javascript
+
